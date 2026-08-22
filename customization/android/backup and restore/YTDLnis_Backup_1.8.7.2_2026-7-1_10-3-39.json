@@ -1,0 +1,1141 @@
+{
+  "app": "YTDLnis_backup",
+  "settings": [
+    {
+      "key": "concurrent_fragments",
+      "type": "Int",
+      "value": "6"
+    },
+    {
+      "key": "skip_updates",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "command_path",
+      "type": "String",
+      "value": "/storage/emulated/0/Download/YTDLnis/Command"
+    },
+    {
+      "key": "use_cookies",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "preferred_format_size",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "youtube_other_extractor_args",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "format_filter",
+      "type": "String",
+      "value": "ALL"
+    },
+    {
+      "key": "use_extra_commands",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "preferred_download_type",
+      "type": "String",
+      "value": "auto"
+    },
+    {
+      "key": "embed_metadata",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "recode_video",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "cache_downloads",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "no_check_certificates",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "format_id_audio",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "prefer_drc_audio",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "useragent_header",
+      "type": "String",
+      "value": "Mozilla/5.0 (Linux; Android 12; CPH2477 Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36"
+    },
+    {
+      "key": "file_name_template_audio",
+      "type": "String",
+      "value": "%(title).170B"
+    },
+    {
+      "key": "embed_thumbnail",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "playlist_as_album",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "show_quick_download_share",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "version",
+      "type": "String",
+      "value": "1.8.7.2"
+    },
+    {
+      "key": "show_terminal",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "swipe_gesture",
+      "type": "HashSet",
+      "value": "[saved, scheduled, queued, templates, cancelled, multipledownloadcard, history, cookies, errored]"
+    },
+    {
+      "key": "proxy",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "retries",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "display_over_apps",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "no_keep_subs",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "prefer_container_over_codec_audio",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "crop_thumbnail",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "concurrent_downloads",
+      "type": "Int",
+      "value": "3"
+    },
+    {
+      "key": "write_thumbnail",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "update_ytdlp_while_downloading",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "sponsorblock_url",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "search_suggestions",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "write_auto_subtitles",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "fragment_retries",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "swipe_gestures_download_card",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "log_downloads",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "compatible_video",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "recommendations_home",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "use_alarm_for_scheduling",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "update_beta",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "high_contrast",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "auto_update_ytdlp",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "no_part",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "youtube_data_fetching_extractor",
+      "type": "String",
+      "value": "NEWPIPE"
+    },
+    {
+      "key": "cache_path",
+      "type": "String",
+      "value": "/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/"
+    },
+    {
+      "key": "music_path",
+      "type": "String",
+      "value": "/storage/emulated/0/Download/YTDLnis/Audio"
+    },
+    {
+      "key": "youtube_data_sync_id",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "incognito",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "audio_format",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "audio_codec",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "mtime",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "sub_format",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "automatic_backup",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "force_keyframes",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "use_scheduler",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "last_used_download_type",
+      "type": "String",
+      "value": "audio"
+    },
+    {
+      "key": "add_chapters",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "format_id",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "write_description",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "use_format_sorting",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "use_code_color_highlighter",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "video_quality",
+      "type": "String",
+      "value": "best"
+    },
+    {
+      "key": "video_embed_thumbnail",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "spl",
+      "type": "Int",
+      "value": "1"
+    },
+    {
+      "key": "use_app_language_for_metadata",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "keep_cache",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "download_card",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "force_ipv4",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "ytdlnis_theme",
+      "type": "String",
+      "value": "System"
+    },
+    {
+      "key": "aria2",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "update_app",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "locale",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "write_subtitles",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "quick_download",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "modify_download_card",
+      "type": "HashSet",
+      "value": "[container, adjust_video, schedule, author, adjust_templates, title, url, adjust_audio]"
+    },
+    {
+      "key": "cleanup_leftover_downloads",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "restrict_filenames",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "update_formats",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "use_itemurl_instead_playlisturl",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "format_order",
+      "type": "String",
+      "value": "filesize"
+    },
+    {
+      "key": "video_codec",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "file_name_template",
+      "type": "String",
+      "value": "%(title).170B"
+    },
+    {
+      "key": "show_count_downloads",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "video_path",
+      "type": "String",
+      "value": "/storage/emulated/0/Download/YTDLnis/Video"
+    },
+    {
+      "key": "video_format",
+      "type": "String",
+      "value": ""
+    },
+    {
+      "key": "metered_networks",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "prevent_duplicate_downloads",
+      "type": "String",
+      "value": "url_type"
+    },
+    {
+      "key": "label_visibility",
+      "type": "String",
+      "value": "always"
+    },
+    {
+      "key": "theme_accent",
+      "type": "String",
+      "value": "blue"
+    },
+    {
+      "key": "thumbnail_format",
+      "type": "String",
+      "value": "jpg"
+    },
+    {
+      "key": "formats_source",
+      "type": "String",
+      "value": "yt-dlp"
+    },
+    {
+      "key": "use_sponsorblock",
+      "type": "Boolean",
+      "value": "true"
+    },
+    {
+      "key": "embed_subtitles",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "remember_download_type",
+      "type": "Boolean",
+      "value": "false"
+    },
+    {
+      "key": "search_engine",
+      "type": "String",
+      "value": "ytsearch"
+    }
+  ],
+  "downloads": [
+    {
+      "author": "Mahendra_kapoor",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/4229a976c0a51029cf252f38e4c6c414video.info.json\" -f \"251/ba/b\" -x --audio-format \"m4a\" -S \"aext:m4a\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/101\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Tum_agar_saath_dene_ka_vada_karo\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"Mahendra_kapoor\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003d4WjVdrzRbA4\"",
+      "downloadId": 101,
+      "downloadPath": [
+        "/storage/emulated/0/MUSIC/MHindi_musics/Tum_agar_saath_dene_ka_vada_karo.m4a"
+      ],
+      "duration": "6:47",
+      "filesize": 10740291,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 10740291,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "",
+        "tbr": "133.211k",
+        "url": "https://rr8---sn-gwpa-25uee.googlevideo.com/videoplayback?expire\u003d1770626428\u0026ei\u003dHEmJab_gLJ-qz7sPwaSEkQo\u0026ip\u003d2409%3A40e4%3A1046%3A8b9c%3A8000%3A%3A\u0026id\u003do-ANn9TFZh-eLBwQVqs0rNrg3uVgWQl7_dk1u22MvrurqK\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d885\u0026met\u003d1770604828%2C\u0026mh\u003d8u\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uee%2Csn-qxaelnel\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d8\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d738750\u0026siu\u003d1\u0026bui\u003dAW-iu_rFxSZMARfiK1-YTzDXaAINDWTZT8Mq_GU2dytVK3PaxzTGsZqbNp_024Tvrwpe6PaLXw\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dxLRhBSqGtxTJfFsMaA9JmP0S\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d6777499\u0026dur\u003d407.021\u0026lmt\u003d1763569627887681\u0026mt\u003d1770604409\u0026fvip\u003d1\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51557447%2C51565115%2C51565681%2C51580970\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d4532534\u0026n\u003dJf1l1-NhwMjWmw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRAIgJVczXaqJa3tVRC4NS-v9s0v4ounefuCWy5EckWrV1cACIFy3E-4cEDsRjd3ujbDbT_Ne4ivV_gcDCAeVP-pHipVg\u0026sig\u003dAJEij0EwRQIhAPKb3Yl2xiexf9TkW0CiQb7WBwWH0cQ-81tlLUbJkKImAiA61KJmTaeCnRULNVyBqP6Fd0VAKf_Zxgr-gtqpvttszQ%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 88,
+      "thumb": "https://i.ytimg.com/vi_webp/4WjVdrzRbA4/maxresdefault.webp",
+      "time": 1770605427,
+      "title": "Tum_agar_saath_dene_ka_vada_karo",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003d4WjVdrzRbA4",
+      "website": "Youtube"
+    },
+    {
+      "author": "Lata_mangeshkar",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/d57bdb9d25f2347a57ee117531b5714evideo.info.json\" -f \"251/ba/b\" -x --audio-format \"m4a\" -S \"aext:m4a\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/102\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Tera_mera_pyar_amar\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"Lata_mangeshkar\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dBV0-rrdPJKw\"",
+      "downloadId": 102,
+      "downloadPath": [
+        "/storage/emulated/0/MUSIC/MHindi_musics/Tera_mera_pyar_amar.m4a"
+      ],
+      "duration": "3:54",
+      "filesize": 5906897,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 5906897,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "",
+        "tbr": "104.944k",
+        "url": "https://rr8---sn-gwpa-25ue.googlevideo.com/videoplayback?expire\u003d1770627072\u0026ei\u003doEuJabXRM67h3LUP4sPkqQQ\u0026ip\u003d2409%3A40e4%3A1046%3A8b9c%3A8000%3A%3A\u0026id\u003do-AKQc6Rj6iB0EZPqO3Xuu0nlqeyoXTRBgUitm6DTm3--l\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d843\u0026met\u003d1770605472%2C\u0026mh\u003du4\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25ue%2Csn-qxaeenlk\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d8\u0026pcm2cms\u003dyes\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d728750\u0026siu\u003d1\u0026bui\u003dAW-iu_rIvYljzs7XkKtwlmQByoP29RVYxmdRgfDEWLVyfIIqbH3EieszSZQHj-q13kYlRxB6wQ\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dj3xsG22W_wTzWIpUdq6t8jES\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d3078813\u0026dur\u003d234.701\u0026lmt\u003d1740992627693192\u0026mt\u003d1770605126\u0026fvip\u003d1\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51557447%2C51565115%2C51565681%2C51580970\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d4532534\u0026n\u003dmBLeEPRIjnc7yw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIhAJ-6R2gYQfrOSHie5aG8t7NTTMvbOjuvo9H8tbJBjERRAiA9y2dPmLji1tmzitX4WelzV6pjib0uC5UtkcAHlMhMbA%3D%3D\u0026sig\u003dAJEij0EwRQIhANC-jL0906iKzwomE7ZzinsDabInhaKUlxWgF1dFGVIGAiAiC6ZmHzujEJPAiBmmjzyEdTTP7W0NdV2oeK64LL0WiQ%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 89,
+      "thumb": "https://i.ytimg.com/vi_webp/BV0-rrdPJKw/maxresdefault.webp",
+      "time": 1770605620,
+      "title": "Tera_mera_pyar_amar",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dBV0-rrdPJKw",
+      "website": "Youtube"
+    },
+    {
+      "author": "(Kishore_kumar)\u0026(Asha_bhosle)",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/e39e5d036b60633f4417cd88114aff61video.info.json\" -f \"251/ba/b\" -x --audio-format \"m4a\" -S \"aext:m4a\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/103\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Yeh_ratein_yeh_mausam\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"(Kishore_kumar)\u0026(Asha_bhosle)\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dzMGYCKr5trw\"",
+      "downloadId": 103,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Yeh_ratein_yeh_mausam.m4a"
+      ],
+      "duration": "3:15",
+      "filesize": 5546546,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 5546546,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "hi",
+        "tbr": "107.388k",
+        "url": "https://rr4---sn-gwpa-25uel.googlevideo.com/videoplayback?expire\u003d1770627402\u0026ei\u003d6kyJaZCKA8Xc4t4P1tDxMA\u0026ip\u003d2409%3A40e4%3A1046%3A8b9c%3A8000%3A%3A\u0026id\u003do-AI3baFob6xKPQOSk8zwEMw_Q3sAakv190py_d4oGVnUQ\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d860\u0026met\u003d1770605802%2C\u0026mh\u003dgN\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uel%2Csn-qxaelnlz\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d4\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d752500\u0026siu\u003d1\u0026bui\u003dAW-iu_rh3ES3_jALoYheSk2YoopjTZ7PkFrPQnQmoynPyG5aog2Pg5UevzRrEKyBl0F0jBkyxQ\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003d5p1nFlIUPDeGSSYlni9KeBkS\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d2617883\u0026dur\u003d195.021\u0026lmt\u003d1746479530483059\u0026mt\u003d1770605363\u0026fvip\u003d5\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51557447%2C51565115%2C51565681%2C51580970\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d4532534\u0026n\u003dHVQrut9Vv6cC_g\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRgIhAJZzEEDmIjzuQHbGxPlDJYp3jV2lNfpmPW3ZzGYj2VhOAiEA8nnkJXErblJDLPiuQv0oSgRLNqiVbG9dtFIIysRXeSs%3D\u0026sig\u003dAJEij0EwRgIhAMzWO9ZwH3xcXvbJnslLCTR5fWeCmCDpaq03kAVYWbiMAiEAi1xyTTy2ApOxj9YnRY6cq8KG2w-kBT8WmnlP8A4et2c%3D",
+        "vcodec": "none"
+      },
+      "id": 90,
+      "thumb": "https://i.ytimg.com/vi_webp/zMGYCKr5trw/maxresdefault.webp",
+      "time": 1770605984,
+      "title": "Yeh_ratein_yeh_mausam",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dzMGYCKr5trw",
+      "website": "Youtube"
+    },
+    {
+      "author": "(kumar_shanu)\u0026(Sadhana_sargam)",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/e18ee4cef8a78ef46662ebf942d5901bvideo.info.json\" -f \"251/ba/b\" -x --audio-format \"m4a\" -S \"aext:m4a\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/104\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Kya_khoob_lagti_ho\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"(kumar_shanu)\u0026(Sadhana_sargam)\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dg7XhrF-jM74\"",
+      "downloadId": 104,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Kya_khoob_lagti_ho.m4a"
+      ],
+      "duration": "4:23",
+      "filesize": 6578084,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 6578084,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "hi",
+        "tbr": "144.959k",
+        "url": "https://rr1---sn-gwpa-25ue7.googlevideo.com/videoplayback?expire\u003d1770631298\u0026ei\u003dIlyJabOHGOfQ9fwP1JnJ0AI\u0026ip\u003d2409%3A40e4%3A1046%3A8b9c%3A8000%3A%3A\u0026id\u003do-ACPJRdOUjS-ViDd6MJfZe_TayVecwDx_JHpt8S4XFCIA\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d952\u0026met\u003d1770609698%2C\u0026mh\u003dvo\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25ue7%2Csn-u1qxa5-54\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d1\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d710000\u0026siu\u003d1\u0026bui\u003dAW-iu_qO0pmkC-ZUDlLdaMGkJAczIqE8ENIMjT4ulS05bwlwxPn8xWneokqympEX6P5yv--DBQ\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003d3r7EpXU99SLNP0pM-A3LRPUS\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d4778249\u0026dur\u003d263.701\u0026lmt\u003d1735878615323749\u0026mt\u003d1770609188\u0026fvip\u003d4\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51557447%2C51565115%2C51565681%2C51580970\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d4532434\u0026n\u003dDaQoOjzJ9kbZaw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRAIgFfmeFDNyFy1aCuSQQnc3XNc_M9wUtJLavM58wwtKd8sCIFGaAE39Q3pCMOBxU1NXvwNbfp39xtRVRDETgQub6eMx\u0026sig\u003dAJEij0EwRQIgMCjdU-OkwFmJG9_lG-4sCz0Ju3qRRdowxCMpdRuKCsMCIQCUIKHHKF2PmkWXusZsccs9d8VKhzKBYeHdrsHzhYm2VA%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 91,
+      "thumb": "https://i.ytimg.com/vi_webp/g7XhrF-jM74/maxresdefault.webp",
+      "time": 1770610118,
+      "title": "Kya_khoob_lagti_ho",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dg7XhrF-jM74",
+      "website": "Youtube"
+    },
+    {
+      "author": "(Lata Mangeshkar)\u0026(Talat Mahmood)",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/7907ab6e700bdbfd206c7fda07c3a649video.info.json\" -f \"251/ba/b\" -x --audio-format \"m4a\" -S \"aext:m4a\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/106\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Itna_na_mujhse_tu_pyar_badha\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"(Lata Mangeshkar)\u0026(Talat Mahmood)\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dPUBaJz8eoRk\"",
+      "downloadId": 106,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Itna_na_mujhse_tu_pyar_badha.m4a"
+      ],
+      "duration": "3:59",
+      "filesize": 8184436,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 8184436,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "hi",
+        "tbr": "121.118k",
+        "url": "https://rr2---sn-gwpa-25uel.googlevideo.com/videoplayback?expire\u003d1770632543\u0026ei\u003d_2CJaZavLZuHssUP3-icuAk\u0026ip\u003d2409%3A40e4%3A1046%3A8b9c%3A8000%3A%3A\u0026id\u003do-AOluhl4-Qmobc7cBuRnFr3wWC4mueiaWm3cSOoF_pG-o\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d1078\u0026met\u003d1770610943%2C\u0026mh\u003d3j\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uel%2Csn-qxa7snel\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d782500\u0026siu\u003d1\u0026bui\u003dAW-iu_ocWoFfvopquseHe4kIPELq6ZKHrl_CUC8rl8er0WgDZ2Q1RrpkB8BOCzFs9VElN8EW3g\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dS3sMBGWtUmeqmS7c59s66HwS\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d3619037\u0026dur\u003d239.041\u0026lmt\u003d1760178697015069\u0026mt\u003d1770610374\u0026fvip\u003d1\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51557447%2C51565115%2C51565681%2C51580970\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003dfy0yKOFJSIj9aQ\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIgBS1qPBTNVmOVQlwJRlotzZtS165nBH8iU5u4ToFi2MsCIQDC8XaX9H5c1TvV2qbLicuG9NOI--A1okTgeuu6_yV4hg%3D%3D\u0026sig\u003dAJEij0EwRQIgbcqDuqATadCBAlWM8KGSoMAMvFtHwhwgUBu2yzT5cUQCIQDFDw8ljMqaLvSpBszP_gmYfHqy78ciin_5dP8G4L3zuA%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 92,
+      "thumb": "https://i.ytimg.com/vi_webp/PUBaJz8eoRk/maxresdefault.webp",
+      "time": 1770611051,
+      "title": "Itna_na_mujhse_tu_pyar_badha",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dPUBaJz8eoRk",
+      "website": "Youtube"
+    },
+    {
+      "author": "Anuradha Paudwal",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/d1c01bb4dbe1f3f70d4d448767397715video.info.json\" -f \"251/ba/b\" -x --audio-format \"mp3\" -S \"aext:mp3\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/114\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Shiv Amritwani Part 1\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"Anuradha Paudwal\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dS7t6x8i9hpk\"",
+      "downloadId": 114,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Shiv Amritwani Part 1.mp3"
+      ],
+      "duration": "4:54",
+      "filesize": 2790450,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "mp3",
+        "encoding": "",
+        "filesize": 2790450,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "hi",
+        "tbr": "106.599k",
+        "url": "https://rr2---sn-gwpa-pmgl.googlevideo.com/videoplayback?expire\u003d1773736697\u0026ei\u003dmb64abGwBuiD9fwPtveGsQM\u0026ip\u003d2409%3A408a%3A2c9f%3A5%3A%3Aad0a%3Ac30f\u0026id\u003do-AAwbOWZlIjCrET44Ft3ZOcrJaermXS_DKNgr4aCD7jeu\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d437\u0026met\u003d1773715097%2C\u0026mh\u003dra\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmgl%2Csn-qxaeense\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pl\u003d45\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d765000\u0026siu\u003d1\u0026bui\u003dAVNa5-xNigafxbNfW0rdyF-hZNDWz4Sc_dcY7P4dOKaOQ5LVXKcuAhIuIu36Fx2VaL3sGayOhQ\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dOZiBHZhnSByIzzrAidwNb18T\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d3918605\u0026dur\u003d294.081\u0026lmt\u003d1773546749088645\u0026mt\u003d1773714579\u0026fvip\u003d5\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681%2C51791334\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003dIBZZyhfQP4HM4Q\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRAIgNYjueFSV3g25opJT4MGLHYs0nylL9EKcXnYTbpXJDQ0CIFEW3mbU5kQUtprcBPbiYLD3OfjtDZYaxTTVXU6Z6gd8\u0026sig\u003dAHEqNM4wRQIgTiYm309CBJwhGc3oCmsmzZgE79uv2-UnXTeuLM5o96ICIQDsmTYrT_RDqG8FkrLHxVJ87kgSw7Wp2iB4zbL4E3Oxkg%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 97,
+      "thumb": "https://i.ytimg.com/vi/S7t6x8i9hpk/maxresdefault.jpg",
+      "time": 1773715396,
+      "title": "Shiv Amritwani Part 1",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dS7t6x8i9hpk",
+      "website": "Youtube"
+    },
+    {
+      "author": "बॉलीवुड सुपरहिट कॉमेडी कलेक्शन ",
+      "command": "--extractor-args \"youtube:lang\u003den\" --print-to-file \"video:%()j\" \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/8a4d4748b7db7b379e30434038a916c4video.info.json\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --sponsorblock-mark \"all\" --embed-chapters -f \"136+251/136+ba/136/b\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/115\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"phir kbhi\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"बॉलीवुड सुपरहिट कॉमेडी कलेक्शन \" --parse-metadata \"%(uploader)s:%(artist)s\" \"https://www.youtube.com/watch?v\u003dAK3LMG8GHFY\"",
+      "downloadId": 115,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Video/phir kbhi.mkv"
+      ],
+      "duration": "2:10:18",
+      "filesize": 520558596,
+      "format": {
+        "acodec": "none",
+        "asr": "None",
+        "ext": "mkv",
+        "encoding": "",
+        "filesize": 520558596,
+        "format_id": "136",
+        "format_note": "720p (1280x568)",
+        "fps": "30",
+        "language": "None",
+        "tbr": "409.853k",
+        "url": "https://rr4---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1774886222\u0026ei\u003d7kjKaZTwFNGEjuMPl6XNgQk\u0026ip\u003d2409%3A408a%3A2b97%3Ac3bf%3A%3Aad0a%3A507\u0026id\u003do-AFpfJ-gNv4PpukUipUdBsvTfhqp-ekDaUVg9AOYncSlB\u0026itag\u003d136\u0026aitags\u003d133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C248%2C278%2C394%2C395%2C396%2C397%2C398%2C399\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d402\u0026met\u003d1774864622%2C\u0026mh\u003dt4\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh7knek\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d4\u0026pcm2cms\u003dyes\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d403750\u0026siu\u003d1\u0026bui\u003dAUUZDGJuK13VKpqt7v5bkZ2ZzDzgMXnOAEdQwn_Wma1TgHXdklFURvv13PJOyhIkMtVwsXAMSA\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003dvideo%2Fmp4\u0026ns\u003dDI8xRUWrNlxYk3TtqHI1UZYT\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d400548772\u0026dur\u003d7818.376\u0026lmt\u003d1759152926948612\u0026mt\u003d1774864155\u0026fvip\u003d5\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5535534\u0026n\u003dGrozRpnjO8XqCw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026sig\u003dAHEqNM4wRQIhAJwLV083QO7wNnxWVpl35ue5yq7cAXgbr2nQaPnf3AW-AiBApyt6_PtsZMiUZcU9RRYa1eqEttLzdM5bH6gjNJmDBA%3D%3D\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRgIhAKGd63A5_Ab1N9FLQshq7c7cmdg5_Fzy1U9-OT2-Tc2sAiEAi5KM68vPKCXBQWogutBy6DCLidKQCLbyt1jHPmtkB44%3D",
+        "vcodec": "avc1.4d401f"
+      },
+      "id": 98,
+      "thumb": "https://i.ytimg.com/vi/AK3LMG8GHFY/hqdefault.jpg",
+      "time": 1774865438,
+      "title": "phir kbhi",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v\u003dAK3LMG8GHFY",
+      "website": "Youtube"
+    },
+    {
+      "author": "ARUN CAB DRIVER",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/d0cb747ae0534b6a18bc78572c840b6bvideo.info.json\" --sponsorblock-mark \"all\" --embed-chapters -f \"396+251/396+ba/396/b\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/116\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"journey to the west full movie hindi dubbed | adventure movie\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"ARUN CAB DRIVER\" --parse-metadata \"%(uploader)s:%(artist)s\" \"https://www.youtube.com/watch?v\u003dxWcbAajhtZQ\"",
+      "downloadId": 116,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Video/journey to the west full movie hindi dubbed ｜ adventure movie.webm"
+      ],
+      "duration": "1:49:59",
+      "filesize": 251492174,
+      "format": {
+        "acodec": "none",
+        "asr": "None",
+        "ext": "webm",
+        "encoding": "",
+        "filesize": 251492174,
+        "format_id": "396",
+        "format_note": "360p (640x272)",
+        "fps": "24",
+        "language": "None",
+        "tbr": "169.279k",
+        "url": "https://rr2---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1774891427\u0026ei\u003dQ13KaeWeFqeZ77AP2ZHJ8QI\u0026ip\u003d2409%3A408a%3A2b97%3Ac3bf%3A%3Aad0a%3A507\u0026id\u003do-ADLmCEz38MosqlhuJ-hmT-yNzAHe4s13C8Hwqxt3hUsz\u0026itag\u003d396\u0026aitags\u003d133%2C134%2C160%2C242%2C243%2C278%2C394%2C395%2C396\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d187\u0026met\u003d1774869827%2C\u0026mh\u003dDM\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh76nes\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026gcr\u003din\u0026initcwndbps\u003d440000\u0026siu\u003d1\u0026bui\u003dAUUZDGLZVlhvsPpF-A84yglqVWxy0WWq8bjJklTf52XsehLuMO0bx9mUGLLFVdATYbjfxP7IAw\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003dvideo%2Fmp4\u0026ns\u003dAwtlvS2gZwaH4t95XU64oNAT\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d139628524\u0026dur\u003d6598.716\u0026lmt\u003d1752661375797366\u0026mt\u003d1774869436\u0026fvip\u003d3\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d543G534\u0026n\u003dl1P2NlDLGEcvVw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026sig\u003dAHEqNM4wRQIhAO9qcyOTu0tyNfg6LhbfmVmbx49JT4s9H7oD2SsrwRIiAiAz6_SeQTRSqequDlxc15r5naJff2txyQFGjqhm1qmkcQ%3D%3D\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIhALtEeKQtPeZQ_luY19h3z80LkET81MVIYMLFtzJQd7bcAiBTrKqjuEJHhFRnXH9tEm3wNfHaGX0P9SrufMhHm7iFKA%3D%3D",
+        "vcodec": "av01.0.01M.08"
+      },
+      "id": 99,
+      "thumb": "https://i.ytimg.com/vi/xWcbAajhtZQ/hqdefault.jpg?v\u003d621b7423",
+      "time": 1774870411,
+      "title": "journey to the west full movie hindi dubbed | adventure movie",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v\u003dxWcbAajhtZQ",
+      "website": "Youtube"
+    },
+    {
+      "author": "Imd Universe ",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/4ea4275fc40c2c14be23d081602edc9evideo.info.json\" --sponsorblock-mark \"all\" --embed-chapters -f \"398+251/398+ba/398/b\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/117\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Journey to the West 2 :- The Demons Strike Back HINDI Dubbed Full Movie 2017\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"Imd Universe \" --parse-metadata \"%(uploader)s:%(artist)s\" \"https://www.youtube.com/watch?v\u003dFJmAlL3AYHI\"",
+      "downloadId": 117,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Video/Journey to the West 2 ：- The Demons Strike Back HINDI Dubbed Full Movie 2017.webm"
+      ],
+      "duration": "1:48:29",
+      "filesize": 746330071,
+      "format": {
+        "acodec": "none",
+        "asr": "",
+        "ext": "webm",
+        "encoding": "",
+        "filesize": 746330071,
+        "format_id": "398",
+        "format_note": "720p (1280x690)",
+        "fps": "24",
+        "language": "",
+        "tbr": "785.127k",
+        "url": "https://rr2---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1774891749\u0026ei\u003dhV7KaYyPEd3T3LUP8q7wOA\u0026ip\u003d2409%3A408a%3A2b97%3Ac3bf%3A%3Aad0a%3A507\u0026id\u003do-AIiTdet9KQymCbp_NCAaw27VSMrl4qzj5T8Tz2FWtRdX\u0026itag\u003d398\u0026aitags\u003d133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C248%2C278%2C394%2C395%2C396%2C397%2C398%2C399\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d384\u0026met\u003d1774870149%2C\u0026mh\u003dLA\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh7kn6s\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026gcr\u003din\u0026initcwndbps\u003d436250\u0026siu\u003d1\u0026bui\u003dAUUZDGKTko0RzvSTU5OdzW9HdVe2jJlfAxcHxFAPv9hZoevulHBaQoqUadrBXLWV-aGiGm33dQ\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003dvideo%2Fmp4\u0026ns\u003dfzlffwFlc-7j5GvgHA1k_c8T\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d638791480\u0026dur\u003d6508.918\u0026lmt\u003d1749392548807279\u0026mt\u003d1774869676\u0026fvip\u003d1\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5537534\u0026n\u003dCwfSmxoPfkaoMA\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026sig\u003dAHEqNM4wRQIhAMvw1NeAxIcVE_FsBKAY4TY9_2pevTQHNCrB-eJS5hieAiByUYdYCC7vPhCJ3cFuwd2SSv2elq_rwLskuaxPuB9XLQ%3D%3D\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIhAIBUqlFWj4-Ma_T0dqGrQ7NZzU6NnhKQoMIlXYXkc6VpAiAOjVzJwXEHr8-ObIueQ9cdwFa7vyWAKZBPhRIm7fgtDQ%3D%3D",
+        "vcodec": "av01.0.05M.08"
+      },
+      "id": 100,
+      "thumb": "https://i.ytimg.com/vi/FJmAlL3AYHI/maxresdefault.jpg",
+      "time": 1774872268,
+      "title": "Journey to the West 2 :- The Demons Strike Back HINDI Dubbed Full Movie 2017",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v\u003dFJmAlL3AYHI",
+      "website": "Youtube"
+    },
+    {
+      "author": "n",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/aa82614b720e92cd6d955eae714dda55video.info.json\" -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/119\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Death of a Bluebird\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"n\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dAyCCfOYVU3Q\"",
+      "downloadId": 119,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Death of a Bluebird.m4a"
+      ],
+      "duration": "1:00",
+      "filesize": 1829831,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 1829831,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "None",
+        "language": "None",
+        "tbr": "133.634k",
+        "url": "https://rr2---sn-gwpa-25uek.googlevideo.com/videoplayback?expire\u003d1775248888\u0026ei\u003dmNHPab_VL_XnqfkPuMHuyAY\u0026ip\u003d2409%3A408a%3A1d97%3A5eda%3A%3Aad8a%3A380c\u0026id\u003do-AKR5yKSq9mxMg_jAp9HBvFNvAh1sDRRP0jLpRg-Xr9XC\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d358\u0026met\u003d1775227288%2C\u0026mh\u003dCQ\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uek%2Csn-qxaelnll\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d373750\u0026siu\u003d1\u0026bui\u003dAUUZDGK3X0sRmfB0UFCS4cejX_qmiesqCUIOWXHs4PKEHW-NmV3EuEsm9-s_cWAx_iytwKv42Q\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003duhbrThYVcw3UUdJs7fCGktAU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d1016644\u0026dur\u003d60.861\u0026lmt\u003d1738856320990702\u0026mt\u003d1775226809\u0026fvip\u003d2\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5308224\u0026n\u003d9mdCFcVEeEbDTQ\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIhAIhLhE7SRyctwWeNG-dtqGNzJ1SbFqNiY2eL9VKMCbyGAiACeX-zW3-9lvNH-nVdNuMut8NTyP3ODZUHa6P9Zns0DA%3D%3D\u0026sig\u003dAHEqNM4wRQIhAJwV2qrSPy-dNXbqEMzA4UqwBsSpSAtBVqGzEiz4NGXSAiB_b6ZozFb61Vrj7ckWY0A6aUuP9dVdFJl9JhvstoF8rg%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 101,
+      "thumb": "https://i.ytimg.com/vi/AyCCfOYVU3Q/maxresdefault.jpg",
+      "time": 1775227511,
+      "title": "Death of a Bluebird",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dAyCCfOYVU3Q",
+      "website": "Youtube"
+    },
+    {
+      "author": "R",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/ac6f98f7520d12ab817c479e940b7aa8video.info.json\" -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/120\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"WUYS\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"R\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" \"https://www.youtube.com/watch?v\u003dgMOFL3Ym_jg\"",
+      "downloadId": 120,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/WUYS.m4a"
+      ],
+      "duration": "2:29",
+      "filesize": 5652798,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 5652798,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "",
+        "tbr": "158.396k",
+        "url": "https://rr4---sn-gwpa-25uek.googlevideo.com/videoplayback?expire\u003d1775249134\u0026ei\u003djtLPae26G6OBjuMP1-S98AQ\u0026ip\u003d2409%3A408a%3A1d89%3Ae800%3A%3Aadca%3A7814\u0026id\u003do-AAl48UcEPy-lFQiTmr_9w495f5tnksepXphCau8sRb0V\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d662\u0026met\u003d1775227534%2C\u0026mh\u003dp4\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uek%2Csn-qxaelnl7\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d4\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d363750\u0026siu\u003d1\u0026bui\u003dAUUZDGIutMYUbtjZ-V66EXFjLFHgtA2uwg020piTBv7TfWkukE3PHaiHwTmKS7fMcCtm0PdMNg\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dDTRi8XLpOZTMOZnV3zz15XoU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d2968759\u0026dur\u003d149.941\u0026lmt\u003d1772398121535448\u0026mt\u003d1775227269\u0026fvip\u003d2\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003d8ZSnF1DZ5gNodQ\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRgIhAK-PSTzDD_fKOgdsSyxUdYjbCFAnRatdXRmjxfXVoPAnAiEAx7Vu68kfSc8iccOBscw4iEI1xLtj6x_QLKziZhzno6M%3D\u0026sig\u003dAHEqNM4wRAIgJAEFVHfPbTDh-qlEL63w-riwaOP0-GFoQlGA1D5IuNkCIFdBNZq4-EyZc4eHul-KwKhrGBdrf_oRs5GwJyFNNTGt",
+        "vcodec": "none"
+      },
+      "id": 102,
+      "thumb": "https://i.ytimg.com/vi/gMOFL3Ym_jg/maxresdefault.jpg",
+      "time": 1775227651,
+      "title": "WUYS",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dgMOFL3Ym_jg",
+      "website": "Youtube"
+    },
+    {
+      "author": "A",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/1bec3cb9d1aa32d2ceabab4145e786fdvideo.info.json\" -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/121\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Want To Love (Just Raw)\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"A\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003drDAAs3Ka3Mo\"",
+      "downloadId": 121,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Want To Love (Just Raw).m4a"
+      ],
+      "duration": "1:22",
+      "filesize": 4256115,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 4256115,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "None",
+        "language": "None",
+        "tbr": "142.728k",
+        "url": "https://rr3---sn-gwpa-25uez.googlevideo.com/videoplayback?expire\u003d1775249499\u0026ei\u003d-9PPaevBI56BjuMP_YyS8AU\u0026ip\u003d2409%3A408a%3A1d89%3Ae800%3A%3Aadca%3A7814\u0026id\u003do-ABhV9n1Q1FneUJK-cgW6mLQ8LuVoQwObbbNB8U1Fhv4Y\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d356\u0026met\u003d1775227899%2C\u0026mh\u003dts\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uez%2Csn-qxaeens6\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d3\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026gcr\u003din\u0026initcwndbps\u003d251250\u0026siu\u003d1\u0026bui\u003dAUUZDGKfl_1RyZC0t867xfXhFItArL4zF4bQhfdnIaAOV73Tv20tlJfiDt4vgS5JiLxnOQ2B2Q\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dYpG6fFDPabChSeUf4_FyMVMU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d1463339\u0026dur\u003d82.021\u0026lmt\u003d1774708170222486\u0026mt\u003d1775227520\u0026fvip\u003d4\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003d5vHK-k7cMxwuRw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIgHQS57LZNelD_qUdVlO9AtxehiCLp0v5_xjJ4SC7_OiECIQDCfi5I6Nx08HvzUaxuSuG2eqEY9Xp77cnQEdEnFCw42A%3D%3D\u0026sig\u003dAHEqNM4wRQIhANnXAIJkfJ_o8Z0buXSBqYnV-D7VgovHovnLada2-UtoAiAavNO0d8XpxZjbDlrJto4zFG6P2_YzuoYuWgWYvSjR5Q%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 103,
+      "thumb": "https://i.ytimg.com/vi/rDAAs3Ka3Mo/maxresdefault.jpg",
+      "time": 1775228041,
+      "title": "Want To Love (Just Raw)",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003drDAAs3Ka3Mo",
+      "website": "Youtube"
+    },
+    {
+      "author": "a",
+      "command": "--extractor-args \"youtube:lang\u003den\" --print-to-file \"video:%()j\" \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/de9057f9e36421dfb1a28e4d5180942fvideo.info.json\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/123\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Corporate Background Royalty\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"a\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003djNY4onLtAWQ\"",
+      "downloadId": 123,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Corporate Background Royalty.m4a"
+      ],
+      "duration": "1:21",
+      "filesize": 3438708,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 3438708,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "None",
+        "language": "en",
+        "tbr": "141.544k",
+        "url": "https://rr2---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1775326617\u0026ei\u003dOQHRaf6kMeTc3LUP_7K84Aw\u0026ip\u003d2409%3A408a%3A2d8b%3A50e9%3A%3Aad4a%3Aba02\u0026id\u003do-ANROlQp59L0LI8lQ9kZ3vj5Zqny2CfUl4rD5PuXAhhnB\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d164\u0026met\u003d1775305017%2C\u0026mh\u003d6I\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh76nle\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pcm2cms\u003dyes\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d540000\u0026siu\u003d1\u0026bui\u003dAUUZDGJcgQCWgG9nV46cdBNnkb3rxcXKLS7dg-7XYU3XiVKfBO2Bd8PbbaGRBYLYdfSnZyAobw\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dOkPFFWsqkN5XEv3LSiWSIjAU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d1450141\u0026dur\u003d81.961\u0026lmt\u003d1752922523594083\u0026mt\u003d1775304588\u0026fvip\u003d5\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d6308224\u0026n\u003dm48fCTGWTXisKg\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026sig\u003dAHEqNM4wRAIgGQm71xdaP-IWhQHqfqXqvrIhh4woRyq4Ll-DxREyKjkCIF23oK8YSJHuaqzgrbM5HH2v781_eoQBUqO2xsAynUdz\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRgIhAOTAvOaHe9XFZPdOOFGV8y9Qr6KEqqX--no-4MTVpxw4AiEAzmBlIexdqskfykxJ4iEyt7-HGnNkPq3-ydSafqfZnvM%3D",
+        "vcodec": "none"
+      },
+      "id": 104,
+      "thumb": "https://i.ytimg.com/vi/jNY4onLtAWQ/maxresdefault.jpg",
+      "time": 1775305204,
+      "title": "Corporate Background Royalty",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003djNY4onLtAWQ",
+      "website": "Youtube"
+    },
+    {
+      "author": "T",
+      "command": "--extractor-args \"youtube:lang\u003den\" --print-to-file \"video:%()j\" \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/e11ee8e03dc00f09c2b83d1c1950ad07video.info.json\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/122\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"DYGO \u0026 Mxng0 \" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"T\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dA8DLRWL9_Y8\"",
+      "downloadId": 122,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/DYGO \u0026 Mxng0 .m4a"
+      ],
+      "duration": "1:30",
+      "filesize": 3952738,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 3952738,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "en",
+        "tbr": "138.262k",
+        "url": "https://rr6---sn-gwpa-25uek.googlevideo.com/videoplayback?expire\u003d1775249678\u0026ei\u003drtTPaeK_FYuOssUPrpjE-AQ\u0026ip\u003d2409%3A408a%3A1d89%3Ae800%3A%3Aadca%3A7814\u0026id\u003do-AHv3s_8Z2x0r7omwHkL_2olIyQmLM5u8EY1oNp_56kw-\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d820\u0026met\u003d1775228078%2C\u0026mh\u003dl8\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-25uek%2Csn-qxa7snel\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d6\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d348750\u0026siu\u003d1\u0026bui\u003dAUUZDGKluSPa9MUTxWv5fK3uXPwMfH0nAYHFzZI7xUqxQVeUSPdsxlIKD0JdUF3AslJpP-qtSw\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dzqjD9xgb6J4sAloyU0hc2aYU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d1555814\u0026dur\u003d90.021\u0026lmt\u003d1772308563665673\u0026mt\u003d1775227744\u0026fvip\u003d2\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003dyMv5RgHi_2gzew\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRgIhAI1kkOLpBkBDofpEh5bTLUxBvxJ0i1XFutZ9JY_PkbkGAiEA4CvCZ_QbMgTPxbVYo5tRjm5Xn5GdAGU6ZJHmYDIRGU8%3D\u0026sig\u003dAHEqNM4wRQIgXGtA49xjAockw2ChWOpISXS72F_L3vxJyD_3HFl325sCIQDQqG7EPrkTcbFVCsK0uqoGpxhz8cMz4T6tkQpYdmMLjQ%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 105,
+      "thumb": "https://i.ytimg.com/vi/A8DLRWL9_Y8/maxresdefault.jpg",
+      "time": 1775305330,
+      "title": "DYGO \u0026 Mxng0 ",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dA8DLRWL9_Y8",
+      "website": "Youtube"
+    },
+    {
+      "author": "THE",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/c079faaa5f2028d44febdd42cc816ebbvideo.info.json\" -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/124\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"DEATH RATTLE\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"THE\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dNrJbFA4KsaA\"",
+      "downloadId": 124,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/DEATH RATTLE.m4a"
+      ],
+      "duration": "1:13",
+      "filesize": 2558673,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 2558673,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "",
+        "tbr": "136.93k",
+        "url": "https://rr4---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1775327139\u0026ei\u003dQwPRabGPEt7JssUPlPPh8Ag\u0026ip\u003d2409%3A408a%3A2d8b%3A50e9%3A%3Aad4a%3Aba02\u0026id\u003do-AF6DcG_5LtlK1TpEtQpiVrk7Ld3lddRTnfEpE6kAn_6k\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d928\u0026met\u003d1775305539%2C\u0026mh\u003d6N\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh76nsl\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d4\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026gcr\u003din\u0026initcwndbps\u003d517500\u0026siu\u003d1\u0026bui\u003dAUUZDGI3n3SXBlgaScyaMhl0qmf2n1ijyZURnIUgrgP3LY5X5BHWXJTOqjSkTFsnBgAGw5LeZA\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003daqJ2iqsJUJpwN31FA-SkpsYU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d1258063\u0026dur\u003d73.501\u0026lmt\u003d1771625162506548\u0026mt\u003d1775305066\u0026fvip\u003d5\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003daQPlqxs6d2-tuA\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRAIgYihQyAnZIhs5IuVyB36I2y_ft_neIrytrA_3cu7tzFUCIF1p0XoPeupcNAMBotMr4WvVwAIliUzMMm3ZXFsa5ipk\u0026sig\u003dAHEqNM4wRQIhAPkQl972xxr2GMPSE674rsx505-DnugD6WNJM7IIUiZ4AiALVy6nr1bPpLojS0swME9xvGfAn6-7vXyVv6dT8OxThg%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 106,
+      "thumb": "https://i.ytimg.com/vi/NrJbFA4KsaA/maxresdefault.jpg",
+      "time": 1775305630,
+      "title": "DEATH RATTLE",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dNrJbFA4KsaA",
+      "website": "Youtube"
+    },
+    {
+      "author": "The Weeknd, Playboi Carti",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/51df0d7d5d132d64ff5a20b299faa1bfvideo.info.json\" -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/125\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Timeless (Instrumental)\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"The Weeknd, Playboi Carti\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003dLiXIoqGXfh8\"",
+      "downloadId": 125,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Timeless (Instrumental).m4a"
+      ],
+      "duration": "4:16",
+      "filesize": 10865314,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 10865314,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "None",
+        "language": "None",
+        "tbr": "139.042k",
+        "url": "https://rr4---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1775331056\u0026ei\u003dkBLRae-dC7jEg8UPtdvd0Ao\u0026ip\u003d2409%3A408a%3A2d8b%3A50e9%3A%3Aad4a%3Aba02\u0026id\u003do-AIuPvKAL9nZcOPx7IP4CRQnnNmt40YHi6JRI5p6SYtIK\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d427\u0026met\u003d1775309456%2C\u0026mh\u003dxk\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh76ner\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d4\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026gcr\u003din\u0026initcwndbps\u003d340000\u0026siu\u003d1\u0026bui\u003dAUUZDGJL9SZQfNsi7F5Q_mRv6haQzzYFzMLlirlsNeUzKZQ8MHlFtzSiOxDzl7ygJLBUE-jL2A\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003ds1KGL1smgg4RWMLGMtdwYn8U\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d4449718\u0026dur\u003d256.021\u0026lmt\u003d1765670824670282\u0026mt\u003d1775308890\u0026fvip\u003d1\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003dmDyYCl8BzAeN4Q\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIhALnPIvXLwT_ZLBUOHXgCgl7QGNfw03UYgWosFj93MvNcAiAU4nXaYt0CHMX57rw1SffUwlOEJ8WmhYafgIu-yrvVdw%3D%3D\u0026sig\u003dAHEqNM4wRgIhAM3F_XeDzbdLwFtU_9R7h1jOljnyTRHCM44WGx_Fn-XdAiEA3K9Bh87sraOaHIT5XP_XBWDXB68RKakmS2gdK5Nb0IU%3D",
+        "vcodec": "none"
+      },
+      "id": 107,
+      "thumb": "https://i.ytimg.com/vi/LiXIoqGXfh8/maxresdefault.jpg",
+      "time": 1775309573,
+      "title": "Timeless (Instrumental)",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dLiXIoqGXfh8",
+      "website": "Youtube"
+    },
+    {
+      "author": "slaponreverb2",
+      "command": "--extractor-args \"youtube:lang\u003den\" --print-to-file \"video:%()j\" \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/c59775229d9f5cafa578fd049ae69894video.info.json\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime -f \"251/ba/b\" -x --audio-format \"aac\" -S \"aext:aac\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/126\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Starly - LONOWN (𝑺𝒍𝒐𝒘𝒆𝒅 𝑵 𝑹𝒆𝒗𝒆𝒓𝒃)\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"slaponreverb2\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" \"https://www.youtube.com/watch?v\u003dP7yhVILTJvY\"",
+      "downloadId": 126,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Starly - LONOWN (𝑺𝒍𝒐𝒘𝒆𝒅 𝑵 𝑹𝒆𝒗𝒆𝒓𝒃).m4a"
+      ],
+      "duration": "3:28",
+      "filesize": 7404010,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "m4a",
+        "encoding": "",
+        "filesize": 7404010,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "None",
+        "language": "en",
+        "tbr": "144.283k",
+        "url": "https://rr2---sn-gwpa-pmge.googlevideo.com/videoplayback?expire\u003d1775331246\u0026ei\u003dThPRaYg8gI6yxQ-H7LzoCA\u0026ip\u003d2409%3A408a%3A2d8b%3A50e9%3A%3Aad4a%3Aba02\u0026id\u003do-AH1-1d1Q_7FsvnlRDJVRpj63FiO6akG9J172f9pnzpTk\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d400\u0026met\u003d1775309646%2C\u0026mh\u003duy\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmge%2Csn-cvh76nsl\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d2\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d342500\u0026siu\u003d1\u0026bui\u003dAUUZDGLVW8nGCi977jnf16rMMDKEBXR3cpapLLiXWN6y58pWqD6H8dpKR2voOEtBA7WA8Hottg\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dEM76v8cq-VoaG_FUkXaKpEYU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d3758605\u0026dur\u003d208.401\u0026lmt\u003d1774113472772951\u0026mt\u003d1775309391\u0026fvip\u003d4\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d5532534\u0026n\u003dSB8Y3VG_KPMnaw\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIhAOqMxrjgBhJOXvF2mklshrN4WG4OuqMq9-R35kbE25J_AiBuilsV5Vw3G9Xkb3zyohtOsrwxoFQGo7eyeUg2697Gaw%3D%3D\u0026sig\u003dAHEqNM4wRQIgO_QmOIMsMZgdUCcK9l-Jylet_BBAlOudsmdhJALBbicCIQCNWqrlRfKxogoPRMl2lrMVW6RYaw2JJjE7OFSbXxMmDA%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 108,
+      "thumb": "https://i.ytimg.com/vi/P7yhVILTJvY/maxresdefault.jpg",
+      "time": 1775310409,
+      "title": "Starly - LONOWN (𝑺𝒍𝒐𝒘𝒆𝒅 𝑵 𝑹𝒆𝒗𝒆𝒓𝒃)",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003dP7yhVILTJvY",
+      "website": "Youtube"
+    },
+    {
+      "author": "(Lata_Mangeshkar)\u0026(Talat_Mahmood)",
+      "command": "--extractor-args \"youtube:lang\u003den\" --newline -N \"6\" --cookies \"/data/user/0/com.deniscerri.ytdl/cache/cookies.txt\" --trim-filenames \"182\" --no-mtime --load-info-json \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/infojsons/a4e39cb91b6127ddbf0e67612aca04a7video.info.json\" -f \"251/ba/b\" -x --audio-format \"mp3\" -S \"aext:mp3\" -P \"/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/downloads/129\" --ppa \"ThumbnailsConvertor:-qmin 1 -q:v 1 -vf crop\u003d\\\"\u0027if(gt(ih,iw),iw,ih)\u0027:\u0027if(gt(iw,ih),ih,iw)\u0027\\\"\" -o \"%(title).170B.%(ext)s\" --replace-in-metadata \"title\" \"^.*$\" \"Itna_Na_Mujhse_Tu_Pyaar_Badha\" --parse-metadata \"%(title)s:%(meta_title)s\" --replace-in-metadata \"uploader\" \"^.*$\" \"(Lata_Mangeshkar)\u0026(Talat_Mahmood)\" --parse-metadata \"%(uploader)s:%(artist)s\" --embed-metadata --parse-metadata \"%(playlist_uploader,artist|)s:^(?P\u003cfirst_artist\u003e.*?)(?:(?\u003d,\\s+)|$)\" --parse-metadata \"%(album,playlist_title,playlist|)s:%(meta_album)s\" --parse-metadata \"%(album_artist,first_artist|)s:%(album_artist)s\" --parse-metadata \"description:(?:.+?Released\\ on\\s*:\\s*(?P\u003cdscrptn_year\u003e\\d{4}))?\" --parse-metadata \"%(dscrptn_year,release_year,release_date\u003e%Y,upload_date\u003e%Y)s:(?P\u003cmeta_date\u003e\\d+)\" --embed-thumbnail --convert-thumbnails \"jpg\" \"https://www.youtube.com/watch?v\u003diZUcBGRoLqo\"",
+      "downloadId": 129,
+      "downloadPath": [
+        "/storage/emulated/0/Download/YTDLnis/Audio/Itna_Na_Mujhse_Tu_Pyaar_Badha.mp3"
+      ],
+      "duration": "3:44",
+      "filesize": 2128813,
+      "format": {
+        "acodec": "opus",
+        "asr": "48000",
+        "ext": "mp3",
+        "encoding": "",
+        "filesize": 2128813,
+        "format_id": "251",
+        "format_note": "MEDIUM AUDIO",
+        "fps": "",
+        "language": "",
+        "tbr": "106.843k",
+        "url": "https://rr5---sn-gwpa-pmgz.googlevideo.com/videoplayback?expire\u003d1775696181\u0026ei\u003d1aTWac_mDPvOssUP9YKVsA4\u0026ip\u003d2409%3A408a%3A2c96%3Ab0c6%3A%3Aad0a%3A870b\u0026id\u003do-AI8SMj4Wef20zrevq0e8UZXax4YJrpG5A-1oje-HsJRd\u0026itag\u003d251\u0026source\u003dyoutube\u0026requiressl\u003dyes\u0026xpc\u003dEgVo2aDSNQ%3D%3D\u0026cps\u003d799\u0026met\u003d1775674581%2C\u0026mh\u003dUv\u0026mm\u003d31%2C29\u0026mn\u003dsn-gwpa-pmgz%2Csn-cvh7knzl\u0026ms\u003dau%2Crdu\u0026mv\u003dm\u0026mvi\u003d5\u0026pl\u003d41\u0026rms\u003dau%2Cau\u0026initcwndbps\u003d755000\u0026siu\u003d1\u0026bui\u003dAUUZDGK1wRCNYJ32jl85wLgnb9wO1a7xfpfNT92w92h3a-fLgAT2BcOIcODLY25XQlW98pJIgg\u0026vprv\u003d1\u0026svpuc\u003d1\u0026mime\u003daudio%2Fwebm\u0026ns\u003dRWPVxdH3Kvt1O-0uDC4Ry_AU\u0026rqh\u003d1\u0026gir\u003dyes\u0026clen\u003d2997253\u0026dur\u003d224.421\u0026lmt\u003d1756621273673249\u0026mt\u003d1775674175\u0026fvip\u003d3\u0026keepalive\u003dyes\u0026lmw\u003d1\u0026fexp\u003d51565115%2C51565681%2C51869321\u0026c\u003dTVHTML5\u0026sefc\u003d1\u0026txp\u003d4532534\u0026n\u003ddqyl4SEtPNbb0A\u0026sparams\u003dexpire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Csiu%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt\u0026sig\u003dAHEqNM4wRgIhAIG6LGd-2pm8gXWO3kwlH7HYxm9_eRrClANTX0KD-3omAiEA7fFhuwoS6n4a7DZ_elq3VfRIwUxT75NdCnrKbB9ATls%3D\u0026lsparams\u003dcps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps\u0026lsig\u003dAPaTxxMwRQIgDdX2uzmVN4GSRf3m38CgZ71VtV2uXR6L8wz4eBqFFdwCIQD348Bokyh92kcZh4IRhkVvUbu4E9aVRyUWVlBIHEa1cw%3D%3D",
+        "vcodec": "none"
+      },
+      "id": 109,
+      "thumb": "https://i.ytimg.com/vi/iZUcBGRoLqo/maxresdefault.jpg",
+      "time": 1775674766,
+      "title": "Itna_Na_Mujhse_Tu_Pyaar_Badha",
+      "type": "audio",
+      "url": "https://www.youtube.com/watch?v\u003diZUcBGRoLqo",
+      "website": "Youtube"
+    }
+  ],
+  "queued": [],
+  "scheduled": [],
+  "cancelled": [],
+  "errored": [],
+  "saved": [],
+  "cookies": [
+    {
+      "content": "# https://youtube.com\n# Generated by YTDLnis\n.accounts.google.com\tTRUE\t/\tTRUE\t13454343843972218\tACCOUNT_CHOOSER\tAFx_qI4n0H-cu5WdjIC3pVEmYMsyU7H8AWJVAd66WOcI1nTOAljwzNV4M4RQTaedR2h_v8RKY4UHJV8E7MmNvb4oYw92apzkIKzpef8eYmSc_y4ZAX2KlJtF25qzJqGyWNBgn0SUQQ8o4Gy0UQr-qVK4N63E8VCAeg\n.google.co.in\tTRUE\t/\tFALSE\t13454343844733239\tAPISID\tyxKWZdRnFpO0dSdM/Ax6pQoLORRvl8oer5\n.google.com\tTRUE\t/\tFALSE\t13454343843740536\tAPISID\tyxKWZdRnFpO0dSdM/Ax6pQoLORRvl8oer5\n.youtube.com\tTRUE\t/\tFALSE\t13454343844216891\tAPISID\tyxKWZdRnFpO0dSdM/Ax6pQoLORRvl8oer5\n.youtube.com\tTRUE\t/\tTRUE\t13419785621003508\tGPS\t1\n.google.co.in\tTRUE\t/\tFALSE\t13454343844732793\tHSID\tAc_sWBSi8hQf41qdr\n.google.com\tTRUE\t/\tFALSE\t13454343843740168\tHSID\tATcCRDQJiFfF8IoNz\n.youtube.com\tTRUE\t/\tFALSE\t13454343844216415\tHSID\tAc_sWBSi8hQf41qdr\n.youtube.com\tTRUE\t/\tTRUE\t13454343845211764\tLOGIN_INFO\tAFmmF2swRgIhALAVE2CMdbtUre1kgPNnKplngzc0JaqaWrn2Fw3MRTxOAiEAmPSqZdlYm3GltHT13x275vyl8vergznUNB2Uc5O8kzg:QUQ3MjNmemZ6eFhzaG01Z1czUEV6V21NSWZtZW9zMzdsVlZZRXFqRnZXdFJMV1JXTGtzanRIUF9LWVdGM205b2RjYXgwVmRtVVNOMmU3WXY5Q0NrTWFZOUQ0cDd5SllwLXpCcGVEU3NGWFloQi1WSjQ3M0VQeXFZdlAyUDJ5NERWT2c1RXY5RlJTYUh3em9BU3phSkpDb05pU25jYUNYTU5B\n.accounts.google.com\tTRUE\t/\tTRUE\t13454343843970832\tLSID\ts.IN|s.youtube:g.a0008gh5XZMzfiHvUphRYyVwRIGR5dt0xE5gOKFmbyc1Brizi3wBdP2dTx62z3ZbxvWuaH-ZywACgYKAbwSARASFQHGX2MiEYzNs74s_qqzFT5rnbWvyhoVAUF8yKqYB4pfKaGWgRl2ANCPc1Qq0076\n.google.co.in\tTRUE\t/\tTRUE\t13435595044733720\tNID\t530\u003dACwt-RhSGXiIjVseYYEYDPE5ucfYEcdd6ySJAVoEX328Q9UAzg64GHMsJ2zOZu8kD5tdygBws7b_-PRrPfKRDmb7rAB06tar8leY63JNuu97mi2lmNYA5-qtggkAXl3H4SbQywew_MwP8u709WkXA-wHkDo7acar9CDx_CZFyXHjJNDwVFNObTkyEwPtW7R-iBvq5z6bE2ZR4jirF7guaNqdL6XT\n.google.com\tTRUE\t/\tTRUE\t13435595032737565\tNID\t530\u003dNFtQsg4uTEdZQ0YPodi5wSjzim1ctNffsMHeojVsL7R7lUp2BZSp1pN4KFBvSFMgiFCh9ybSCS8oD7NAM5L1-Hpw9m3nXcwSH2m7ZbbeXdGXvYaEYcYBTuGO3jmvPVrpLtvo5gjUQjUpIR6VqN9Hi_lM6XL9Q2evAAJ4hc9WxAmTuYdQ9szXjpvAJvxjiUgN6DxKb8sHWSjDUIT7A8k5_24xLn1nWwWfolUS08zmyoe_VFJyJNodKlJZchsmbeXJOqKEw1W0djfr7569d5OSU8p9zhgHOYz3mMvjNWdmnvbzqZxBGnykiZQgWWwqXX5jSFUwWs9G9PpD3cwXbsf1jlm9NbTowuSVsNmwsMoLqEAsAiEVoSFgJQjCFpGAKLl1_GnuMHGKqcqEutfZro5uKAct3-IOaNuUzGJAlF2y2Hl_MVAHj9H3FiqXUaagkhPgkPoiJP1gPdJ79hGcgnAQBMYKRJIbO4GeSJ2gdl7HSvbJTNEAWAhv5qSHC4KTVcRvF2kCci0oARdUi-A29p_Mu35gT6MoYEVQol5wHe2ZA9ggZF4TXni_glQj6asWJAkxow7Pjz57j36Ei2cYUksY6hiJD9LogfRaIs_k6I461sKUHUjNtt5MyiCdJgkQeLJFlkXYhep01uSkl92QlVxgFqGumA\n.accounts.google.com\tTRUE\t/\tTRUE\t13422375832000000\tOTZ\t8550104_34_34__34_\n.youtube.com\tTRUE\t/\tTRUE\t13454343846323054\tPREF\tf6\u003d40000000\u0026tz\u003dAsia.Calcutta\n.google.co.in\tTRUE\t/\tTRUE\t13454343844733415\tSAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.google.com\tTRUE\t/\tTRUE\t13454343843740769\tSAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.youtube.com\tTRUE\t/\tTRUE\t13454343844217081\tSAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.google.co.in\tTRUE\t/\tFALSE\t13454343844733830\tSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpZeVdkrqvIN3wLWq9RU6NbQACgYKAX8SARASFQHGX2Mi7KBcyVW_YekVKvSziF9FCxoVAUF8yKrNtOZNk1iTMW_nb6dEpjk80076\n.google.com\tTRUE\t/\tFALSE\t13454343843738110\tSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpZeVdkrqvIN3wLWq9RU6NbQACgYKAX8SARASFQHGX2Mi7KBcyVW_YekVKvSziF9FCxoVAUF8yKrNtOZNk1iTMW_nb6dEpjk80076\n.youtube.com\tTRUE\t/\tFALSE\t13454343844222841\tSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpZeVdkrqvIN3wLWq9RU6NbQACgYKAX8SARASFQHGX2Mi7KBcyVW_YekVKvSziF9FCxoVAUF8yKrNtOZNk1iTMW_nb6dEpjk80076\n.google.com\tTRUE\t/\tFALSE\t13451319843972570\tSIDCC\tAKEyXzWxLOsm-lwW_SgfIV3tNXI32wUPWksYx5C3MtUw_RlFGOW6tGzH0EmID4OIvYBnaIAQBg\n.youtube.com\tTRUE\t/\tFALSE\t13451319845471323\tSIDCC\tAKEyXzVlUZ7_9RDmmZZksRw9-5fOE__Pkl8C3LwJ56bVB3qutUUTH_GVmlPKRLYkOLI81Mg7\n.google.co.in\tTRUE\t/\tTRUE\t13454343844733112\tSSID\tAS4ms6wUXmlFoAPKr\n.google.com\tTRUE\t/\tTRUE\t13454343843740346\tSSID\tAgPTssGuXNSqV0cOv\n.youtube.com\tTRUE\t/\tTRUE\t13454343844216664\tSSID\tAS4ms6wUXmlFoAPKr\n.accounts.google.com\tTRUE\t/\tTRUE\t13454343843971459\t__Host-1PLSID\ts.IN|s.youtube:g.a0008gh5XZMzfiHvUphRYyVwRIGR5dt0xE5gOKFmbyc1Brizi3wBg5-oIVZ3EBeiMYI8rK9mEAACgYKARESARASFQHGX2MiN3X1UXtJq8SSo3TYz6X5mxoVAUF8yKo37fj6Xjjboq8Bh5lUP_KJ0076\n.accounts.google.com\tTRUE\t/\tTRUE\t13454343843971837\t__Host-3PLSID\ts.IN|s.youtube:g.a0008gh5XZMzfiHvUphRYyVwRIGR5dt0xE5gOKFmbyc1Brizi3wB2xDBWQOxjACEe7HH8dHOiAACgYKAXcSARASFQHGX2MiKBSuzkrRF6WHc84FyTTrZhoVAUF8yKpU2sVR_s-wvc9welfFE1OM0076\n.accounts.google.com\tTRUE\t/\tTRUE\t13454343843741543\t__Host-GAPS\t1:ZMp8EnuCpYjidm_4b-fSG04DXle4RhtGBr-nFUg3PrwOX88_hAY5nOYo2gU6cqvt9mOJ9B7yxeYi9mow_TBgg_RQI6Yo9w:Vovy4U2RGGYBW3yp\n.google.co.in\tTRUE\t/\tTRUE\t13454343844733516\t__Secure-1PAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.google.com\tTRUE\t/\tTRUE\t13454343843740956\t__Secure-1PAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.youtube.com\tTRUE\t/\tTRUE\t13454343844222185\t__Secure-1PAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.google.co.in\tTRUE\t/\tTRUE\t13454343844733944\t__Secure-1PSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpBzFQAfi-yYdDefEqM3DAKgACgYKATYSARASFQHGX2MijSgSo1X7_hLnphrf271VshoVAUF8yKpF7zW59VkEzaPI4Cn_H-BS0076\n.google.com\tTRUE\t/\tTRUE\t13454343843738704\t__Secure-1PSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpBzFQAfi-yYdDefEqM3DAKgACgYKATYSARASFQHGX2MijSgSo1X7_hLnphrf271VshoVAUF8yKpF7zW59VkEzaPI4Cn_H-BS0076\n.youtube.com\tTRUE\t/\tTRUE\t13454343844223007\t__Secure-1PSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpBzFQAfi-yYdDefEqM3DAKgACgYKATYSARASFQHGX2MijSgSo1X7_hLnphrf271VshoVAUF8yKpF7zW59VkEzaPI4Cn_H-BS0076\n.google.com\tTRUE\t/\tTRUE\t13451319843972897\t__Secure-1PSIDCC\tAKEyXzXO19T1rF6Z1nq9I6mOlww0RkOb2J0SMuIJPBeDh3SmzQlnWsjjDSUnbfdEOExnfAsD\n.youtube.com\tTRUE\t/\tTRUE\t13451319845471745\t__Secure-1PSIDCC\tAKEyXzWlIVsUh089SY62QG5XWbvfU4iZHUIv9HwoxsqrK1uOkGoTWonf4CP_diNsIiUTjgX7\n.youtube.com\tTRUE\t/\tTRUE\t13451319844215494\t__Secure-1PSIDTS\tsidts-CjQBWhotCciyojkglEthiqWm89uaaYEmjJYEG8TTPEo1s3JbfvCgmKQXtFH1xNHSCi2mT7yKEAA\n.google.co.in\tTRUE\t/\tTRUE\t13454343844733620\t__Secure-3PAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.google.com\tTRUE\t/\tTRUE\t13454343843741112\t__Secure-3PAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.youtube.com\tTRUE\t/\tTRUE\t13454343844222638\t__Secure-3PAPISID\tioqCo2HL06B9rCEv/A6PBxONf9CU3-Njxi\n.google.co.in\tTRUE\t/\tTRUE\t13454343844734099\t__Secure-3PSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpdYNVDMyFhj8nHm487bsSSwACgYKAbISARASFQHGX2MimYKFhUyGQn9yQBWmVEIxXhoVAUF8yKoamCTZx-JsVfrUUVSje7O40076\n.google.com\tTRUE\t/\tTRUE\t13454343843739052\t__Secure-3PSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpdYNVDMyFhj8nHm487bsSSwACgYKAbISARASFQHGX2MimYKFhUyGQn9yQBWmVEIxXhoVAUF8yKoamCTZx-JsVfrUUVSje7O40076\n.youtube.com\tTRUE\t/\tTRUE\t13454343844223169\t__Secure-3PSID\tg.a0008gh5Xdg1cQ3ZK3EcflPBy05afF_7JpVr1chL7RN_-n6hmEGpdYNVDMyFhj8nHm487bsSSwACgYKAbISARASFQHGX2MimYKFhUyGQn9yQBWmVEIxXhoVAUF8yKoamCTZx-JsVfrUUVSje7O40076\n.google.com\tTRUE\t/\tTRUE\t13451319843973212\t__Secure-3PSIDCC\tAKEyXzUfg91FbQ077wvGuLrqrKCz_Bhy1El3s4Q3ALwHMkCpQDGsM6MD34KQR8ImQUVnIQb2OA\n.youtube.com\tTRUE\t/\tTRUE\t13451319845472086\t__Secure-3PSIDCC\tAKEyXzWqESCdyfrDUPagc7t8clMNRDKEI3KCuRcQ1QdAkAWGKpLxkKZfBCMlI9ozOyQbvjmD5A\n.youtube.com\tTRUE\t/\tTRUE\t13451319844216050\t__Secure-3PSIDTS\tsidts-CjQBWhotCciyojkglEthiqWm89uaaYEmjJYEG8TTPEo1s3JbfvCgmKQXtFH1xNHSCi2mT7yKEAA\n.youtube.com\tTRUE\t/\tTRUE\t13435335845470552\tVISITOR_INFO1_LIVE\tXkweJkMFJgg\n.youtube.com\tTRUE\t/\tTRUE\t13435335845470982\tVISITOR_PRIVACY_METADATA\tCgJJThIEGgAgXw%3D%3D\n.youtube.com\tTRUE\t/\tTRUE\t0\tYSC\tzkGJA-QmNi8\n.youtube.com\tTRUE\t/\tTRUE\t13435335845212461\t__Secure-ROLLOUT_TOKEN\tCKTXjc332tbqPxCYoL_4qdSTAxjEloOEqtSTAw%3D%3D\n",
+      "description": "",
+      "enabled": true,
+      "id": 1,
+      "url": "https://youtube.com"
+    }
+  ],
+  "templates": [],
+  "shortcuts": [],
+  "search_history": [
+    {
+      "id": 18,
+      "query": "https://youtu.be/eFwdw7RhqnI?si\u003dmNuhcQEtOkOxB2K9"
+    },
+    {
+      "id": 17,
+      "query": "https://youtu.be/VkyNqGsfJdM"
+    },
+    {
+      "id": 16,
+      "query": "https://youtu.be/P7yhVILTJvY"
+    },
+    {
+      "id": 15,
+      "query": "https://youtu.be/NrJbFA4KsaA"
+    },
+    {
+      "id": 14,
+      "query": "https://youtu.be/A8DLRWL9_Y8"
+    },
+    {
+      "id": 13,
+      "query": "https://youtu.be/gMOFL3Ym_jg"
+    },
+    {
+      "id": 12,
+      "query": "https://youtube.com/shorts/Z_4lA72vRq8"
+    },
+    {
+      "id": 11,
+      "query": "https://youtu.be/S7t6x8i9hpk"
+    },
+    {
+      "id": 10,
+      "query": "https://youtu.be/m-Is9KGVMSM"
+    },
+    {
+      "id": 9,
+      "query": "https://youtu.be/H72SuQXHcmE"
+    },
+    {
+      "id": 8,
+      "query": "https://youtu.be/vWSY9DiUG-8"
+    },
+    {
+      "id": 7,
+      "query": "https://youtu.be/hD7EfkJBhVo"
+    },
+    {
+      "id": 6,
+      "query": "https://youtu.be/qnU1f7rXhW4"
+    },
+    {
+      "id": 5,
+      "query": "https://youtu.be/PUBaJz8eoRk"
+    },
+    {
+      "id": 4,
+      "query": "https://youtu.be/zMGYCKr5trw"
+    },
+    {
+      "id": 3,
+      "query": "https://youtu.be/BV0-rrdPJKw"
+    },
+    {
+      "id": 2,
+      "query": "https://youtu.be/4WjVdrzRbA4"
+    },
+    {
+      "id": 1,
+      "query": "https://youtube.com/playlist?list\u003dPLFr_jkwUp0hjYeUjPCK5bPGiECXj_0ecZ"
+    }
+  ],
+  "observe_sources": []
+}
